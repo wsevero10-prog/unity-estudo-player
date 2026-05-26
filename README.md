@@ -10,6 +10,8 @@ Projeto simples criado para aprender:
 
 O jogador pode:
 - mover para esquerda (A)
+- mover para frente(W)
+- mover para baixo(S)
 - mover para direita (D)
 
 O objeto possui:
